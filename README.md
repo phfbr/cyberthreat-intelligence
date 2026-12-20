@@ -104,6 +104,8 @@ Exploração das categorias de fraquezas de segurança associadas às vulnerabil
 
 **06 — Análise Temporal**
 
+Evolução diária das publicações, distribuição por status NVD e identificação de concentrações temporais.
+
 ### Visualização do dashboard
 
 #### 01 — Visão Geral
@@ -124,7 +126,21 @@ Exploração das categorias de fraquezas de segurança associadas às vulnerabil
 #### 06 — Análise Temporal
 ![Análise Temporal](docs/images/06-analise-temporal.png)
 
-Evolução diária das publicações, distribuição por status NVD e identificação de concentrações temporais.
+## Como executar
+
+Requisitos: Python 3 e acesso à internet para consultar a API da NVD.
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate        # Windows (PowerShell: .\.venv\Scripts\Activate.ps1)
+pip install -r requirements.txt
+```
+
+Os scripts da pasta `scripts/` são numerados e documentam o pipeline na ordem em que foi construído: testes da API e coleta (`01` a `20`), auditorias da fonte (`21` a `37`), camada Silver (`38` a `46`) e camada Gold (`47` a `67`). Os scripts de auditoria e validação conferem o resultado de cada etapa.
+
+As pastas `data/bronze/`, `data/silver/` e `data/gold/` não são versionadas. Para reproduzir o projeto, execute a coleta e as etapas seguintes a partir da raiz do repositório, pois os caminhos são relativos a ela. A coleta depende da disponibilidade da API da NVD e retorna os registros do momento da consulta.
+
+O dashboard está no arquivo `powerbi/CyberThreat Intelligence - Global Security Analytics.pbix`, que abre no Power BI Desktop.
 
 ## Qualidade e validação dos dados
 
