@@ -10,6 +10,20 @@ O objetivo é explorar padrões de vulnerabilidades divulgadas, classificações
 
 ---
 
+## O que os dados mostram
+
+Recorte: **uma semana**, de 1º a 7 de outubro de 2026. Os números descrevem esses sete dias e não indicam tendência.
+
+1. **Quase metade das falhas é grave.** Das 2.743 CVEs publicadas, 1.337 (48,7%) têm severidade alta ou crítica: 1.039 altas e 298 críticas. Outras 174 ainda não tinham pontuação CVSS.
+2. **Poucos tipos de falha se repetem muito.** Cinco classificações CWE, entre 251, aparecem em 836 CVEs, 33% das 2.516 classificadas. As mais comuns são XSS (CWE-79, 302 CVEs), falta de autorização (CWE-862, 190) e injeção de SQL (CWE-89, 135).
+3. **A mais comum não é a que mais gera falha crítica.** Entre as críticas, a primeira é falta de autenticação em função crítica (CWE-306, 22 CVEs), seguida de injeção de SQL e injeção de código (CWE-89 e CWE-94, 20 cada).
+4. **A publicação é irregular.** O dia 6 concentrou 1.018 CVEs, 37% da semana. Isso mostra quando os registros foram publicados, não quando as falhas surgiram.
+5. **O ranking de fabricantes cobre só um quarto da base.** Apenas 715 CVEs (26%) tinham fabricante e produto informados. Nesse grupo, o Google aparece em 285, mas isso não permite dizer que é o fabricante mais vulnerável.
+
+**O que isso sugere:** com metade das falhas em nível alto ou crítico, a severidade sozinha não basta para decidir o que corrigir primeiro. Seria preciso cruzar com exploração conhecida (como o catálogo KEV da CISA) e com os sistemas que a empresa usa. Este projeto não faz esse cruzamento.
+
+---
+
 ## Visão geral
 
 A crescente quantidade de vulnerabilidades divulgadas exige processos confiáveis de coleta, tratamento e análise de dados.
